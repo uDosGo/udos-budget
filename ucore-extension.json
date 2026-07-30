@@ -1,0 +1,12 @@
+{
+  "id": "udos-budget",
+  "name": "uDos Budget Plugin",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "description": "Budget policy and status plugin routes for uCore",
+  "optional": true,
+  "api_prefix": "/api/budget",
+  "entrypoint": "udos_budget.setup",
+  "route_registrar": "udos_budget.routes.register_routes",
+  "dependencies": ["ucore-core", "ucore-secrets"]
+}
